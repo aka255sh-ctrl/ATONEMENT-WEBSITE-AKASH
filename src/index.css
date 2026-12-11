@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+    font-family: 'DM Sans', sans-serif;
+    color: #e9e0d1;
+    background: #090909;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+    font-weight: 400
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth;
+    background: #090909
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: #090909
+}
+
+button {
+    font: inherit
+}
+
+button:focus-visible {
+    outline: 1px solid #b08d57;
+    outline-offset: 5px
+}
+
+::selection {
+    background: #570d18;
+    color: #fff
+}
